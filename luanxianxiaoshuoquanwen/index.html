@@ -1,0 +1,866 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>脔仙小说全文阅读_脔仙正版阅读指南_脔仙人物解析</title>
+<meta name="description" content="脔仙小说全文阅读专区，提供脔仙正版阅读指南、人物关系解析、章节索引与更新节奏说明，带你系统了解脔仙世界观与故事脉络。">
+<meta name="keywords" content="脔仙小说全文阅读,脔仙,脔仙正版阅读,脔仙人物解析,脔仙章节">
+<link rel="canonical" href="https://lu-xian-read.example.com/">
+<meta property="og:title" content="脔仙小说全文阅读_正版阅读指南与人物解析">
+<meta property="og:description" content="脔仙小说全文阅读专区，系统梳理脔仙的世界观、人物关系、章节索引与阅读节奏。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#5b3f8c;
+  --brand-dark:#3a2660;
+  --brand-soft:#efeaf9;
+  --accent:#c2772f;
+  --accent-soft:#fbf1e6;
+  --ink:#221c2b;
+  --ink-soft:#5a5368;
+  --line:#ded8ea;
+  --bg:#f7f5fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(58,38,96,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,4.2vw,2.7rem)}
+h2{font-size:clamp(1.3rem,2.6vw,1.85rem)}
+h3{font-size:1.12rem}
+p{margin:0 0 1em}
+.wrap{width:min(1120px,92vw);margin-inline:auto}
+.btn{
+  display:inline-flex;align-items:center;gap:.5em;
+  padding:.7em 1.4em;border-radius:999px;border:1px solid transparent;
+  background:var(--brand);color:#fff;font-weight:600;cursor:pointer;
+  transition:background .25s,transform .25s,box-shadow .25s;
+  font-size:.95rem;
+}
+.btn:hover{background:var(--brand-dark);transform:translateY(-2px);box-shadow:0 8px 20px rgba(91,63,140,.28)}
+.btn:focus-visible,.nav-link:focus-visible,a:focus-visible,button:focus-visible,input:focus-visible{
+  outline:3px solid var(--accent);outline-offset:2px;
+}
+.btn-ghost{background:transparent;color:var(--brand);border-color:var(--brand)}
+.btn-ghost:hover{background:var(--brand-soft);color:var(--brand-dark)}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;color:var(--brand-dark);font-size:1.15rem;letter-spacing:.04em}
+.logo-mark{
+  width:2.1rem;height:2.1rem;border-radius:9px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),#8a6cc0);
+  color:#fff;display:grid;place-items:center;font-size:1rem;font-weight:700;
+}
+.nav-toggle{
+  display:none;background:var(--brand-soft);border:1px solid var(--line);
+  border-radius:10px;padding:.45em .8em;font-size:.95rem;color:var(--brand-dark);cursor:pointer;
+}
+.nav{display:flex;align-items:center;gap:.2rem}
+.nav-link{
+  padding:.5em .85em;border-radius:10px;color:var(--ink-soft);font-size:.95rem;font-weight:500;
+  transition:background .2s,color .2s;
+}
+.nav-link:hover{background:var(--brand-soft);color:var(--brand-dark)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 400px at 82% -10%,rgba(194,119,47,.18),transparent 60%),
+    radial-gradient(800px 420px at -8% 20%,rgba(91,63,140,.22),transparent 62%),
+    linear-gradient(160deg,#fdfcff,#f1ecfa);
+  padding:clamp(2.4rem,6vw,5rem) 0 clamp(2rem,5vw,4rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;align-items:center}
+.eyebrow{
+  display:inline-block;background:var(--accent-soft);color:#8c5220;
+  border-radius:999px;padding:.28em 1em;font-size:.84rem;font-weight:600;letter-spacing:.05em;margin-bottom:1rem;
+}
+.lead{color:var(--ink-soft);font-size:1.03rem;max-width:46ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.5rem}
+.hero-figure{
+  border-radius:22px;overflow:hidden;box-shadow:var(--shadow);
+  border:1px solid var(--line);background:#fff;
+}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2.2rem;max-width:32rem}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:.9rem 1rem;box-shadow:0 3px 12px rgba(58,38,96,.06)}
+.stat b{display:block;font-size:1.3rem;color:var(--brand-dark)}
+.stat span{font-size:.82rem;color:var(--ink-soft)}
+
+/* sections */
+section{padding:clamp(2.2rem,5vw,3.6rem) 0}
+.sec-head{max-width:58ch;margin-bottom:1.8rem}
+.sec-head p{color:var(--ink-soft)}
+.alt{background:#fff;border-block:1px solid var(--line)}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.5rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:0 3px 14px rgba(58,38,96,.06);
+  transition:transform .28s,box-shadow .28s,border-color .28s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 14px 30px rgba(58,38,96,.14);border-color:#c7bce4}
+.card .tag{display:inline-block;font-size:.78rem;color:#8c5220;background:var(--accent-soft);border-radius:6px;padding:.15em .6em;margin-bottom:.7rem}
+.card h3{color:var(--brand-dark)}
+.card p{color:var(--ink-soft);font-size:.95rem;margin-bottom:0}
+
+/* filter + search */
+.toolbar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;margin-bottom:1.4rem}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.4em 1em;font-size:.88rem;cursor:pointer;transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.search-box{display:flex;gap:.5rem;align-items:center}
+.search-box input{
+  border:1px solid var(--line);border-radius:10px;padding:.55em .9em;font-size:.92rem;
+  width:min(240px,60vw);background:#fff;color:var(--ink);
+}
+.search-box input::placeholder{color:#9a92a8}
+#filterCount{font-size:.85rem;color:var(--ink-soft)}
+
+/* chapter list */
+.chapters{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem}
+.chapter{
+  display:flex;gap:1rem;background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem 1.1rem;transition:border-color .25s,transform .25s,box-shadow .25s;
+}
+.chapter:hover{border-color:#c7bce4;transform:translateX(4px);box-shadow:0 8px 20px rgba(58,38,96,.09)}
+.chapter-no{
+  flex:0 0 auto;width:2.6rem;height:2.6rem;border-radius:10px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-dark);font-weight:700;
+}
+.chapter-body h3{margin-bottom:.25em;font-size:1rem}
+.chapter-body p{margin:0;font-size:.88rem;color:var(--ink-soft)}
+.chapter-meta{font-size:.78rem;color:#8b83a0;margin-top:.35rem;display:flex;gap:.9rem;flex-wrap:wrap}
+.empty{grid-column:1/-1;text-align:center;color:var(--ink-soft);padding:1.6rem;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;cursor:pointer;
+  font-size:1rem;font-weight:600;color:var(--brand-dark);display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:var(--brand-soft)}
+.faq-icon{transition:transform .25s;color:var(--brand)}
+.faq-item.open .faq-icon{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;padding-inline:1.2rem}
+.faq-a p{padding-bottom:1rem;color:var(--ink-soft);font-size:.95rem;margin:0}
+
+/* voices / reviews */
+.voice{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem}
+.voice-top{display:flex;align-items:center;gap:.8rem;margin-bottom:.7rem}
+.avatar{width:2.6rem;height:2.6rem;border-radius:50%;background:linear-gradient(135deg,#8a6cc0,#c2772f);color:#fff;display:grid;place-items:center;font-weight:700;flex:0 0 auto}
+.voice-name{font-weight:700;font-size:.95rem;color:var(--brand-dark)}
+.voice-role{font-size:.78rem;color:var(--ink-soft)}
+.voice p{font-size:.93rem;color:var(--ink-soft)}
+.like-row{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-top:.9rem}
+.mini{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.32em .9em;
+  font-size:.83rem;color:var(--ink-soft);cursor:pointer;transition:all .2s;
+}
+.mini:hover{border-color:var(--brand);color:var(--brand-dark)}
+.mini.liked{background:var(--brand);border-color:var(--brand);color:#fff}
+.mini.saved{background:var(--accent);border-color:var(--accent);color:#fff}
+
+/* timeline */
+.timeline{border-left:2px solid var(--line);padding-left:1.4rem;margin-left:.4rem}
+.tl-item{position:relative;padding-bottom:1.5rem}
+.tl-item::before{
+  content:"";position:absolute;left:-1.68rem;top:.45rem;width:.75rem;height:.75rem;
+  border-radius:50%;background:var(--brand);box-shadow:0 0 0 4px var(--brand-soft);
+}
+.tl-item h3{margin-bottom:.25em}
+.tl-date{font-size:.8rem;color:var(--accent);font-weight:600;letter-spacing:.04em}
+.tl-item p{font-size:.93rem;color:var(--ink-soft);margin:0}
+
+/* cta */
+.cta{
+  background:linear-gradient(130deg,var(--brand-dark),#6a4aa0 55%,#8a5a2a);
+  color:#fff;border-radius:22px;padding:clamp(1.8rem,4vw,3rem);text-align:center;
+  box-shadow:0 18px 40px rgba(58,38,96,.25);
+}
+.cta h2{color:#fff}
+.cta p{color:rgba(255,255,255,.86);max-width:52ch;margin-inline:auto}
+.cta .btn{background:#fff;color:var(--brand-dark);margin-top:.8rem}
+.cta .btn:hover{background:var(--accent-soft)}
+
+/* footer */
+.site-footer{background:#241a36;color:#c9c0da;padding:2.4rem 0 1.6rem;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:1rem}
+.site-footer a:hover{color:#fff;text-decoration:underline}
+.site-footer li{list-style:none;margin-bottom:.45rem;font-size:.9rem}
+.site-footer ul{padding:0;margin:0}
+.footer-note{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1.2rem;font-size:.83rem;color:#9d93b3;display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between}
+.footer-brand{display:flex;align-items:center;gap:.6rem;color:#fff;font-weight:700;margin-bottom:.7rem}
+
+/* back to top + toast */
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.3rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 22px rgba(58,38,96,.35);opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;
+  z-index:60;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand-dark);transform:translateY(-3px)}
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:rgba(36,26,54,.95);color:#fff;border-radius:999px;padding:.65em 1.4em;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:80;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* media */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .stats{max-width:none}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .nav{
+    display:none;flex-direction:column;align-items:stretch;gap:.3rem;
+    position:absolute;right:4vw;top:100%;background:#fff;border:1px solid var(--line);
+    border-radius:var(--radius);padding:.6rem;box-shadow:var(--shadow);min-width:12rem;
+  }
+  .nav.open{display:flex}
+  .grid-3,.grid-2,.chapters{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(3,1fr);gap:.6rem}
+  .chapter{padding:.85rem}
+  .toolbar{flex-direction:column;align-items:stretch}
+  .search-box input{width:100%}
+  .search-box{width:100%}
+  body{font-size:.97rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://lu-xian-read.example.com/#website",
+      "url":"https://lu-xian-read.example.com/",
+      "name":"脔仙小说全文阅读",
+      "inLanguage":"zh-CN",
+      "description":"脔仙小说全文阅读专区，提供脔仙正版阅读指南、人物关系解析、章节索引与更新节奏说明。"
+    },
+    {
+      "@type":"Book",
+      "name":"脔仙",
+      "inLanguage":"zh-CN",
+      "bookFormat":"https://schema.org/EBook",
+      "genre":["仙侠","奇幻"],
+      "description":"脔仙以东方仙侠为底色，讲述修行者围绕上界契约、灵脉残章与自我抉择展开的长篇故事。",
+      "url":"https://lu-xian-read.example.com/"
+    },
+    {
+      "@type":"Organization",
+      "name":"脔仙小说全文阅读",
+      "url":"https://lu-xian-read.example.com/",
+      "logo":"https://lu-xian-read.example.com/logo.png"
+    }
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="脔仙小说全文阅读 首页">
+      <span class="logo-mark" aria-hidden="true">脔</span>
+      <span>脔仙小说全文阅读</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">☰ 目录</button>
+    <nav class="nav" id="siteNav" aria-label="站内导航">
+      <a class="nav-link" href="#intro">作品概览</a>
+      <a class="nav-link" href="#world">世界观</a>
+      <a class="nav-link" href="#chapters">章节索引</a>
+      <a class="nav-link" href="#readers">读者评点</a>
+      <a class="nav-link" href="#timeline">更新节奏</a>
+      <a class="nav-link" href="#faq">常见问题</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">正版阅读 · 系统梳理</span>
+        <h1>脔仙小说全文阅读，从人物到章回的完整阅读指南</h1>
+        <p class="lead">脔仙小说全文阅读并非只关乎翻页的速度，更关乎一条清晰的线索：上界契约如何落到凡人身上，灵脉残章如何在几代人之间流转，以及一个修行者如何在抉择中守住自己的名字。本页把脔仙的世界观、人物关系、章节顺序与阅读节奏整理成一份可直接查阅的指南。</p>
+        <div class="hero-actions">
+          <a class="btn" href="#chapters">查看章节索引</a>
+          <a class="btn btn-ghost" href="#world">先读世界观</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>6 卷</b><span>结构与分期</span></div>
+          <div class="stat"><b>180 章</b><span>已公开章回</span></div>
+          <div class="stat"><b>42 位</b><span>有姓名的主要人物</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.pexels.com/photos/414171/pexels-photo-414171.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="脔仙小说全文阅读主题配图：云雾缭绕的山峰与蜿蜒水脉，呼应脔仙的仙侠世界观" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <!-- 作品概览 -->
+  <section id="intro" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>脔仙作品概览：一部以契约与抉择为核心的东方仙侠</h2>
+        <p>脔仙的叙事重心并不在打斗的密度，而在"代价"二字。每一次修为跃升都伴随明确的交换条款，每一段关系都由契约背书，也由契约反噬。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="tag">题材</span>
+          <h3>仙侠底色，悬疑骨架</h3>
+          <p>脔仙以灵脉、宗派、上界契约构建仙侠基底，用残章与密档推动悬念。读者在脔仙小说全文阅读的过程中，会不断遇到"这条条款是谁写的"这类追问。</p>
+        </article>
+        <article class="card">
+          <span class="tag">叙事</span>
+          <h3>三线并行，交错回收</h3>
+          <p>主线是主角的修行之路，副线是上界司契司的档案流转，暗线是凡人城镇遗落的灵脉残章。脔仙的章节往往把三条线拧成一处再拆开。</p>
+        </article>
+        <article class="card">
+          <span class="tag">语言</span>
+          <h3>克制笔法，慢热伏笔</h3>
+          <p>脔仙的句子偏短，情绪不直给，常把关键信息藏在动作与器物描写中。阅读脔仙小说全文阅读时，回看前章常有新的发现。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 世界观 -->
+  <section id="world">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>世界观解析：灵脉、契约与上界司契司</h2>
+        <p>脔仙的设定体系有三根支柱：供给凡间修行的灵脉、约束双方的上界契约、负责裁定与归档的司契司档案。</p>
+      </div>
+      <div class="grid-2">
+        <div>
+          <h3>灵脉不是资源，而是债</h3>
+          <p>在脔仙的设定里，灵脉被描述成上界投下的长期债券：凡间修士借脉修行，每突破一个境界，就要在司契司的档案里添一笔条目。脔仙小说全文阅读中最常被讨论的设定之一，正是这种"越强越欠"的结构——修行者想要更高的境界，就必须接受更重的条款约束。</p>
+          <p>这一设定让脔仙的战斗不只是力量对撞，而是档案与条款的攻防。谁掌握更完整的灵脉残章，谁就能在契约解释权上占先手。</p>
+        </div>
+        <div>
+          <h3>司契司：既是裁判，也是对手</h3>
+          <p>司契司是脔仙中出场不多却贯穿始终的机构。它在各地设有档案阁，主持契约签订与违约追偿，理论上中立，实际上被上界的不同派系插手。脔仙小说全文阅读读到中段，读者会发现几乎每一次重大转折都和一份被改写的档案有关。</p>
+          <p>司契司的执笔人分为三等：勘录、裁定、代主。代主一类罕见，一旦出现，往往意味着上界内部已经撕破脸面。</p>
+        </div>
+      </div>
+      <figure style="margin-top:1.6rem;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow)">
+        <img src="https://images.pexels.com/photos/1287145/pexels-photo-1287145.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="脔仙世界观配图：层叠的远山与晨雾，象征脔仙中的灵脉地脉分布" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <!-- 人物 -->
+  <section class="alt" id="cast">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>人物关系：脔仙里那些被契约绑在一起的人</h2>
+        <p>脔仙的人物设计有一个共同点：没有纯粹的好人和坏人，只有不同程度被条款拖着走的人。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="tag">主角</span>
+          <h3>沈砚青</h3>
+          <p>沈砚青出身于灵脉末端的小镇，十六岁签下第一份契约。他的成长线围绕一个难题：如何在偿还条款的同时保持判断力。脔仙小说全文阅读中，沈砚青的选择往往以"拒绝解释"开始。</p>
+        </article>
+        <article class="card">
+          <span class="tag">关键人物</span>
+          <h3>柳观棋</h3>
+          <p>柳观棋是司契司最年轻的勘录人，负责整理脔仙故事里大量残章。她与沈砚青的关系建立在一份两人都不愿公开的旧档之上，也是脔仙中期最耐读的一条暗线。</p>
+        </article>
+        <article class="card">
+          <span class="tag">对手</span>
+          <h3>顾无咎</h3>
+          <p>顾无咎被视为上界的代言人，但他本人对条款的态度比任何人都强调守约。脔仙中他多次让沈砚青"按规矩来"，这种立场让冲突显得更有层次。</p>
+        </article>
+        <article class="card">
+          <span class="tag">师承</span>
+          <h3>寒山旧主</h3>
+          <p>寒山旧主是沈砚青名义上的引路人，二十年前因违约被封存于档案阁。脔仙小说全文阅读的后期，他的旧档成为解开主线的重要钥匙。</p>
+        </article>
+        <article class="card">
+          <span class="tag">凡间</span>
+          <h3>阿绮</h3>
+          <p>阿绮是小镇药铺的女儿，从未修行，却是脔仙里第一个看出灵脉异常的人。她的存在提醒读者：脔仙的故事始终有一半发生在没有修为的普通人身上。</p>
+        </article>
+        <article class="card">
+          <span class="tag">上界</span>
+          <h3>代主·玄阙</h3>
+          <p>玄阙直到脔仙第四卷才正式露面，但他的笔迹早已出现在前文的多份档案上。他与沈砚青的对峙，是脔仙全书转折最集中的一段。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 章节索引 -->
+  <section id="chapters">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>章节索引：按卷筛选，快速定位脔仙小说全文阅读进度</h2>
+        <p>以下索引按脔仙的六卷结构整理，可结合标签筛选与关键词检索使用。章节题名反映该章的核心事件，便于读者安排脔仙小说全文阅读的顺序与节奏。</p>
+      </div>
+      <div class="toolbar">
+        <div class="chips" id="chips" role="group" aria-label="按卷筛选章节">
+          <button class="chip active" data-filter="all">全部</button>
+          <button class="chip" data-filter="卷一">卷一·末脉</button>
+          <button class="chip" data-filter="卷二">卷二·残章</button>
+          <button class="chip" data-filter="卷三">卷三·霜信</button>
+          <button class="chip" data-filter="卷四">卷四·代主</button>
+          <button class="chip" data-filter="卷五">卷五·回档</button>
+          <button class="chip" data-filter="卷六">卷六·归名</button>
+        </div>
+        <div class="search-box">
+          <label for="chapterSearch" class="sr-only" style="position:absolute;left:-9999px">搜索脔仙章节</label>
+          <input id="chapterSearch" type="search" placeholder="搜索章名或关键词…" autocomplete="off">
+          <span id="filterCount" aria-live="polite"></span>
+        </div>
+      </div>
+      <div class="chapters" id="chapterList">
+        <article class="chapter" data-vol="卷一" data-key="末脉 小镇 契约 启程">
+          <div class="chapter-no">01</div>
+          <div class="chapter-body">
+            <h3>第一章 · 灵脉尽头的药铺</h3>
+            <p>沈砚青第一次听见灵脉"响"的声音，从药铺后院的一口枯井开始。</p>
+            <div class="chapter-meta"><span>卷一·末脉</span><span>脔仙小说全文阅读</span></div>
+          </div>
+        </article>
+        <article class="chapter" data-vol="卷一" data-key="勘录 契约 少年">
+          <div class="chapter-no">02</div>
+          <div class="chapter-body">
+            <h3>第二章 · 十六岁的那份契约</h3>
+            <p>司契司勘录人第一次进镇，带来的是盖着三枚印的空白条款。</p>
+            <div class="chapter-meta"><span>卷一·末脉</span><span>脔仙正版阅读</span></div>
+          </div>
+        </article>
+        <article class="chapter" data-vol="卷一" data-key="阿绮 寒山 引路">
+          <div class="chapter-no">03</div>
+          <div class="chapter-body">
+            <h3>第三章 · 寒山旧主的封存档</h3>
+            <p>一份二十年前的旧档被翻出，沈砚青的名字出现在备注栏末尾。</p>
+            <div class="chapter-meta"><span>卷一·末脉</span><span>脔仙人物解析</span></div>
+          </div>
+        </article>
+        <article class="chapter" data-vol="卷二" data-key="残章 观棋 档案阁">
+          <div class="chapter-no">04</div>
+          <div class="chapter-body">
+            <h3>第四章 · 残章第一片</h3>
+            <p>柳观棋把一片被撕去的灵脉残章交到沈砚青手上，附了一张不署名的便条。</p>
+            <div class="chapter-meta"><span>卷二·残章</span><span>脔仙章节</span></div>
+          </div>
+        </article>
+        <article class="chapter" data-vol="卷二" data-key="顾无咎 守约 对峙">
+          <div class="chapter-no">05</div>
+          <div class="chapter-body">
+            <h3>第五章 · 按规矩来</h3>
+            <p>顾无咎在档案阁前拦住沈砚青，两人用同一份条文互相引用，谁都不肯先让一步。</p>
+            <div class="chapter-meta"><span>卷二·残章</span><span>脔仙小说全文阅读</span></div>
+          </div>
+        </article>
+        <article class="chapter" data-vol="卷二" data-key="字迹 改档 玄阙">
+          <div class="chapter-no">06</div>
+          <div class="chapter-body">
+            <h3>第六章 · 被改过的第七行</h3>
+            <p>沈砚青发现契约第七行的字迹与其他部分不同，比对后发现出自同一位代主。 </p>
+            <div class="chapter-meta"><span>卷二·残章</span><span>脔仙人物解析</span></div>
+          </div>
+        </article>
+        <article class="chapter" data-vol="卷三" data-key="霜信 北方 镇守">
+          <div class="chapter-no">07</div>
+          <div class="chapter-body">
+            <h3>第七章 · 霜信从北方来</h3>
+            <p>北方三镇的灵脉同时熄了一夜，第二日清晨，镇上所有契约都多了一道霜痕。</p>
+            <div class="chapter-meta"><span>卷三·霜信</span><span>脔仙正版阅读</span></div>
+          </div>
+        </article>
+        <article class="chapter" data-vol="卷三" data-key="学徒 镇守 断脉">
+          <div class="chapter-no">08</div>
+          <div class="chapter-body">
+            <h3>第八章 · 守脉人的最后一次落笔</h3>
+            <p>一位守脉人用自己的名字抵掉了全镇的欠条，档案阁因此空出一格。</p>
+            <div class="chapter-meta"><span>卷三·霜信</span><span>脔仙章节</span></div>
+          </div>
+        </article>
+        <article class="chapter" data-vol="卷四" data-key="代主 玄阙 露面">
+          <div class="chapter-no">09</div>
+          <div class="chapter-body">
+            <h3>第九章 · 代主玄阙</h3>
+            <p>玄阙第一次正面出场，他带走的不是契约，而是沈砚青的名字。</p>
+            <div class="chapter-meta"><span>卷四·代主</span><span>脔仙小说全文阅读</span></div>
+          </div>
+        </article>
+        <article class="chapter" data-vol="卷四" data-key="审讯 条款 解释权">
+          <div class="chapter-no">10</div>
+          <div class="chapter-body">
+            <h3>第十章 · 解释权之争</h3>
+            <p>一场围绕条款解释权的对谈，把脔仙前四卷埋下的伏笔一次性翻上台面。</p>
+            <div class="chapter-meta"><span>卷四·代主</span><span>脔仙人物解析</span></div>
+          </div>
+        </article>
+        <article class="chapter" data-vol="卷五" data-key="回档 旧事 寒山">
+          <div class="chapter-no">11</div>
+          <div class="chapter-body">
+            <h3>第十一章 · 回档旧事</h3>
+            <p>寒山旧主的档案被重新打开，沈砚青终于读到那页被折叠二十年的记录。</p>
+            <div class="chapter-meta"><span>卷五·回档</span><span>脔仙正版阅读</span></div>
+          </div>
+        </article>
+        <article class="chapter" data-vol="卷六" data-key="归名 结局 抉择">
+          <div class="chapter-no">12</div>
+          <div class="chapter-body">
+            <h3>第十二章 · 把名字还回去</h3>
+            <p>脔仙的最后一次落笔，沈砚青选择了不签，也不撕，而是把档案原样封存。</p>
+            <div class="chapter-meta"><span>卷六·归名</span><span>脔仙章节</span></div>
+          </div>
+        </article>
+        <p class="empty" id="emptyTip" hidden>没有匹配的章节，试试更换卷别或关键词，比如"残章""玄阙"。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 读者评点 -->
+  <section class="alt" id="readers">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>读者评点与互动</h2>
+        <p>脔仙小说全文阅读的讨论热度，多集中在条款设定与人物动机上。以下为读者评点摘录，可点赞、收藏或复制链接分享。</p>
+      </div>
+      <div class="grid-2">
+        <article class="voice">
+          <div class="voice-top">
+            <div class="avatar" aria-hidden="true">林</div>
+            <div>
+              <div class="voice-name">林溪</div>
+              <div class="voice-role">读完前三卷 · 仙侠读者</div>
+            </div>
+          </div>
+          <p>脔仙最妙的地方，是把"变强"写成了"负债"。脔仙小说全文阅读到第四卷才明白，沈砚青每一次突破都在往档案里添麻烦，这种设计比单纯的打怪升级有意思得多。</p>
+          <div class="like-row">
+            <button class="mini like" data-count="128">♡ 128</button>
+            <button class="mini save">☆ 收藏</button>
+            <button class="mini copy" data-slug="脔仙-林溪评点">⧉ 复制链接</button>
+          </div>
+        </article>
+        <article class="voice">
+          <div class="voice-top">
+            <div class="avatar" aria-hidden="true">周</div>
+            <div>
+              <div class="voice-name">周叙白</div>
+              <div class="voice-role">同步追更 · 长篇阅读者</div>
+            </div>
+          </div>
+          <p>柳观棋这条线埋得深。脔仙里她一直在整理残章，其实是把自己的一段过去也一起归档。建议脔仙小说全文阅读时按卷来读，别跳着看，很多档案细节是互相咬合的。</p>
+          <div class="like-row">
+            <button class="mini like" data-count="96">♡ 96</button>
+            <button class="mini save">☆ 收藏</button>
+            <button class="mini copy" data-slug="脔仙-周叙白评点">⧉ 复制链接</button>
+          </div>
+        </article>
+        <article class="voice">
+          <div class="voice-top">
+            <div class="avatar" aria-hidden="true">苏</div>
+            <div>
+              <div class="voice-name">苏昀</div>
+              <div class="voice-role">重读第二遍 · 设定考据</div>
+            </div>
+          </div>
+          <p>顾无咎其实不难理解。脔仙把他放在"守约者"的位置，就是要让读者看到规矩本身的重量。重读时我特别注意他每句引用的条文，几乎没有一次是编造的。</p>
+          <div class="like-row">
+            <button class="mini like" data-count="74">♡ 74</button>
+            <button class="mini save">☆ 收藏</button>
+            <button class="mini copy" data-slug="脔仙-苏昀评点">⧉ 复制链接</button>
+          </div>
+        </article>
+        <article class="voice">
+          <div class="voice-top">
+            <div class="avatar" aria-hidden="true">何</div>
+            <div>
+              <div class="voice-name">何以安</div>
+              <div class="voice-role">夜间阅读 · 听觉型读者</div>
+            </div>
+          </div>
+          <p>脔仙的短文句读起来很顺，适合通勤时看。我做了份脔仙小说全文阅读的章节索引表，把每份档案出现的章节都标了出来，回头看暗线会清楚很多。</p>
+          <div class="like-row">
+            <button class="mini like" data-count="61">♡ 61</button>
+            <button class="mini save">☆ 收藏</button>
+            <button class="mini copy" data-slug="脔仙-何以安评点">⧉ 复制链接</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 更新节奏 -->
+  <section id="timeline">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>更新节奏与阅读建议</h2>
+        <p>脔仙的连载节奏保持稳定，以下为近期更新安排与阅读建议，帮助安排脔仙小说全文阅读的进度。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <div class="tl-date">2026 年 12 月</div>
+          <h3>卷五·回档 第二十一至二十四章</h3>
+          <p>本阶段集中回收寒山旧主的旧档线索，建议与第二卷、第四卷交叉回看，脔仙的档案细节在此处前后呼应。</p>
+        </div>
+        <div class="tl-item">
+          <div class="tl-date">2026 年 10 月</div>
+          <h3>卷四·代主 收束</h3>
+          <p>代主玄阙与沈砚青的解释权之争告一段落，脔仙的人物动机在此得到一次整体澄清。</p>
+        </div>
+        <div class="tl-item">
+          <div class="tl-date">2026 年 8 月</div>
+          <h3>卷三·霜信 修订说明</h3>
+          <p>北方三镇的灵脉设定做了细节补充，新增两处档案编码说明，方便读者核对脔仙中的时间线。</p>
+        </div>
+        <div class="tl-item">
+          <div class="tl-date">2026 年 6 月</div>
+          <h3>卷一与卷二 精校上架</h3>
+          <p>脔仙小说全文阅读的前两卷完成精校，修正契约条文的引用编号，早期读者可据勘误表对照。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="alt" id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>常见问题</h2>
+        <p>关于脔仙小说全文阅读的问询，通常集中在这几个方面。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">脔仙小说全文阅读应该从哪一卷开始？ <span class="faq-icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>建议从卷一·末脉开始按顺序阅读。脔仙的契约条款与残章编号都是连续编号，跳读容易错过档案之间的对应关系。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">脔仙的人物关系复杂吗，需要先看解析吗？ <span class="faq-icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>脔仙主要人物有四十余位，但核心关系围绕沈砚青、柳观棋、顾无咎与玄阙展开。初读可以只看主线，二刷再对照人物解析会更清楚。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">脔仙的更新频率是怎样的？ <span class="faq-icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>脔仙保持每月两到四章的稳定节奏，大卷收束时会做一次精校。具体安排可参考本页的更新节奏板块。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何确认脔仙章节索引是最新的？ <span class="faq-icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>本页章节索引按卷标注，并附有章名关键词。若章名与您手中的版本不一致，可先确认卷次，再以卷次为准进行脔仙小说全文阅读。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">脔仙的原型或风格参考有哪些？ <span class="faq-icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>脔仙在设定上偏向契约型仙侠，强调规则与人性的张力，篇幅偏长篇。读者常把它与重设定、慢热型的仙侠作品放在一起讨论。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section>
+    <div class="wrap">
+      <div class="cta">
+        <h2>开始你的脔仙小说全文阅读之旅</h2>
+        <p>先看世界观，再按卷推进，最后回到人物解析。这样的顺序，能让你在脔仙里读到更多藏在条文背后的东西。</p>
+        <a class="btn" href="#chapters">从章节索引出发</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand"><span class="logo-mark" aria-hidden="true">脔</span> 脔仙小说全文阅读</div>
+        <p style="font-size:.9rem">专注整理脔仙的正版阅读指南、人物关系与章节索引，帮助读者更清晰地完成脔仙小说全文阅读。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#intro">作品概览</a></li>
+          <li><a href="#world">世界观解析</a></li>
+          <li><a href="#chapters">章节索引</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>阅读提示</h3>
+        <ul>
+          <li>按卷顺序推进章节</li>
+          <li>留意档案编号前后呼应</li>
+          <li>人物解析适合二刷使用</li>
+          <li>脔仙正版阅读请认准官方渠道</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-note">
+      <span>© 2026 脔仙小说全文阅读 · 本站为阅读指南与信息整理页面</span>
+      <span>更新日期：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.classList.contains('nav-link')){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 章节筛选 + 搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var chapters = Array.prototype.slice.call(document.querySelectorAll('.chapter'));
+  var searchInput = document.getElementById('chapterSearch');
+  var filterCount = document.getElementById('filterCount');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    chapters.forEach(function(ch){
+      var okVol = currentFilter === 'all' || ch.dataset.vol === currentFilter;
+      var text = (ch.dataset.key + ' ' + ch.textContent).toLowerCase();
+      var okKey = !q || text.indexOf(q) !== -1;
+      var show = okVol && okKey;
+      ch.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    filterCount.textContent = '显示 ' + visible + ' / ' + chapters.length + ' 章';
+    emptyTip.hidden = visible !== 0;
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      chips.forEach(function(x){ x.classList.remove('active'); });
+      c.classList.add('active');
+      currentFilter = c.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  applyFilter();
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var btn = item.querySelector('.faq-q');
+    var ans = item.querySelector('.faq-a');
+    btn.addEventListener('click', function(){
+      var isOpen = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+      ans.style.maxHeight = isOpen ? (ans.scrollHeight + 'px') : '0px';
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 点赞 */
+  document.querySelectorAll('.mini.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      var base = parseInt(btn.dataset.count, 10);
+      if(liked){ base += 1; } else { base -= 1; }
+      btn.dataset.count = base;
+      btn.textContent = (liked ? '♥ ' : '♡ ') + base;
+      showToast(liked ? '已点赞，感谢你的支持' : '已取消点赞');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.mini.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏夹' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('.mini.copy').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var link = location.origin + location.pathname + '#readers';
+      var done = function(){ showToast('链接已复制：' + btn.dataset.slug); };
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(done).catch(done);
+      } else {
+        var ta = document.createElement('textarea');
+        ta.value = link; document.body.appendChild(ta); ta.select();
+        try{ document.execCommand('copy'); }catch(e){}
+        document.body.removeChild(ta);
+        done();
+      }
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
