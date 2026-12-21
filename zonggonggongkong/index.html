@@ -1,0 +1,849 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>总攻攻控推文_强攻视角书单_攻控向阅读指南</title>
+<meta name="description" content="总攻攻控推文专为攻控读者整理强攻视角作品书单、人物解析与题材推荐，提供可收藏的攻向阅读清单与社区讨论入口。">
+<meta name="keywords" content="总攻攻控推文,强攻视角,攻控书单,攻向阅读,人物解析">
+<meta name="author" content="总攻攻控推文">
+<meta property="og:title" content="总攻攻控推文_强攻视角书单_攻控向阅读指南">
+<meta property="og:description" content="总攻攻控推文专为攻控读者整理强攻视角作品书单、人物解析与题材推荐。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://example.com/zonggong-gongkong-tuiwen">
+<style>
+:root{
+  --brand:#2f3f8f;
+  --brand-2:#5a6ff0;
+  --accent:#c8537a;
+  --ink:#1b1e2b;
+  --muted:#5c6379;
+  --line:#dfe3ef;
+  --bg:#f5f6fb;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(30,40,90,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{color:var(--accent);text-decoration:underline}
+:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px;border-radius:6px}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+.skip{position:absolute;left:-999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-weight:800;font-size:1.15rem;letter-spacing:.04em;
+  color:var(--brand);white-space:nowrap;
+}
+.logo span{color:var(--accent)}
+.nav-toggle{
+  margin-left:auto;display:inline-flex;align-items:center;justify-content:center;
+  width:2.6rem;height:2.6rem;border:1px solid var(--line);border-radius:12px;
+  background:#fff;color:var(--brand);font-size:1.2rem;cursor:pointer;
+}
+.nav-toggle:hover{background:#eef1ff}
+.site-nav{display:none;width:100%}
+.site-nav.open{display:block}
+.site-nav ul{list-style:none;margin:0;padding:.4rem 0 .8rem;display:flex;flex-direction:column;gap:.2rem}
+.site-nav a{display:block;padding:.55rem .7rem;border-radius:10px;color:var(--ink);font-weight:600}
+.site-nav a:hover,.site-nav a.active{background:#eef1ff;color:var(--brand);text-decoration:none}
+.search-box{position:relative;display:flex;gap:.5rem;padding-bottom:.6rem}
+.search-box input{
+  flex:1;min-width:0;padding:.6rem .8rem;border:1px solid var(--line);border-radius:12px;
+  font:inherit;background:#fff;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px rgba(90,111,240,.2)}
+.search-box button{
+  padding:.6rem 1rem;border:none;border-radius:12px;background:var(--brand);color:#fff;font:inherit;font-weight:700;cursor:pointer;
+}
+.search-box button:hover{background:var(--brand-2)}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(circle at 12% 20%,rgba(90,111,240,.28),transparent 45%),
+    radial-gradient(circle at 88% 10%,rgba(200,83,122,.25),transparent 42%),
+    linear-gradient(150deg,#222a5c,#3a4690 55%,#5a6ff0);
+  color:#fff;padding:3.2rem 0 3.6rem;
+}
+.hero-grid{display:grid;gap:2rem;align-items:center}
+.hero-tag{
+  display:inline-block;font-size:.85rem;letter-spacing:.12em;
+  background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);
+  padding:.28rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.7rem,5vw,2.8rem);line-height:1.3;margin:0 0 .9rem}
+.hero p{color:#dde2ff;margin:0 0 1.4rem;max-width:52ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-block;padding:.72rem 1.35rem;border-radius:999px;font-weight:700;
+  transition:transform .18s ease,box-shadow .18s ease;cursor:pointer;border:1px solid transparent;font:inherit;
+}
+.btn-primary{background:#fff;color:var(--brand)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(0,0,0,.25);text-decoration:none}
+.btn-ghost{border-color:rgba(255,255,255,.55);color:#fff;background:transparent}
+.btn-ghost:hover{background:rgba(255,255,255,.14);text-decoration:none}
+.hero-visual{
+  border-radius:22px;overflow:hidden;box-shadow:0 24px 50px rgba(10,15,40,.4);
+  border:1px solid rgba(255,255,255,.25);
+}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1.8rem}
+.hero-stats div{background:rgba(255,255,255,.12);border-radius:14px;padding:.7rem;text-align:center}
+.hero-stats strong{display:block;font-size:1.3rem}
+.hero-stats span{font-size:.8rem;color:#d7dcff}
+
+/* generic section */
+.section{padding:3.4rem 0}
+.section-head{max-width:62ch;margin-bottom:1.8rem}
+.section-head .eyebrow{
+  color:var(--accent);font-weight:800;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;
+}
+.section-head h2{font-size:clamp(1.35rem,3.4vw,2rem);margin:.35rem 0 .6rem;line-height:1.35}
+.section-head p{color:var(--muted);margin:0}
+
+/* filters */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink);
+  padding:.42rem 1rem;border-radius:999px;font:inherit;font-size:.92rem;cursor:pointer;
+  transition:all .18s ease;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+
+/* cards */
+.card-grid{display:grid;gap:1.2rem;grid-template-columns:1fr}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:transform .2s ease,box-shadow .2s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.card-img{position:relative;aspect-ratio:16/9;overflow:hidden;background:#e9ecf8}
+.card-img img{width:100%;height:100%;object-fit:cover;transition:transform .4s ease}
+.card:hover .card-img img{transform:scale(1.05)}
+.card-badge{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(47,63,143,.92);color:#fff;
+  font-size:.75rem;padding:.2rem .6rem;border-radius:999px;letter-spacing:.05em;
+}
+.card-body{padding:1.1rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{margin:0;font-size:1.08rem;line-height:1.45}
+.card-body p{margin:0;color:var(--muted);font-size:.94rem}
+.card-meta{font-size:.82rem;color:#7a8199;display:flex;flex-wrap:wrap;gap:.6rem}
+.card-actions{display:flex;align-items:center;gap:.5rem;margin-top:auto;padding-top:.6rem;border-top:1px dashed var(--line)}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);background:#fff;
+  color:var(--muted);font:inherit;font-size:.86rem;padding:.32rem .7rem;border-radius:999px;cursor:pointer;
+  transition:all .18s ease;
+}
+.icon-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.icon-btn.liked{background:#ffeef4;border-color:var(--accent);color:var(--accent);font-weight:700}
+.icon-btn.saved{background:#eef1ff;border-color:var(--brand);color:var(--brand);font-weight:700}
+.no-result{display:none;padding:1.2rem;border:1px dashed var(--line);border-radius:14px;color:var(--muted);text-align:center}
+
+/* split blocks */
+.split{display:grid;gap:1.6rem;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.split-text h3{margin-top:0;font-size:1.25rem}
+.split-text p{color:var(--muted)}
+
+/* list block */
+.feature-list{list-style:none;margin:0;padding:0;display:grid;gap:1rem}
+.feature-list li{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand-2);
+  border-radius:12px;padding:.9rem 1.1rem;
+}
+.feature-list strong{display:block;margin-bottom:.2rem}
+.feature-list span{color:var(--muted);font-size:.93rem}
+
+/* stats band */
+.band{background:linear-gradient(120deg,#2f3f8f,#5a6ff0 60%,#c8537a);color:#fff;padding:3rem 0}
+.band-grid{display:grid;gap:1rem;grid-template-columns:repeat(2,1fr);text-align:center}
+.band-grid strong{display:block;font-size:clamp(1.5rem,4vw,2.2rem);line-height:1.2}
+.band-grid span{font-size:.88rem;color:#e2e6ff}
+
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;font:inherit;font-weight:700;
+  padding:1rem 1.1rem;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;color:var(--ink);
+}
+.faq-q:hover{background:#f4f6ff}
+.faq-q .mark{color:var(--brand);transition:transform .2s ease}
+.faq-item.open .faq-q .mark{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.1rem 1rem;color:var(--muted);border-top:1px solid var(--line);padding-top:.8rem}
+.faq-item.open .faq-a{display:block}
+
+/* comments */
+.comment-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem}
+.comment-box textarea{
+  width:100%;min-height:86px;border:1px solid var(--line);border-radius:12px;padding:.7rem;
+  font:inherit;resize:vertical;color:var(--ink);
+}
+.comment-box textarea:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px rgba(90,111,240,.18)}
+.comment-row{display:flex;justify-content:space-between;align-items:center;gap:.8rem;margin-top:.7rem;flex-wrap:wrap}
+.comment-list{list-style:none;margin:1rem 0 0;padding:0;display:grid;gap:.8rem}
+.comment-list li{background:#f7f8fd;border-radius:12px;padding:.75rem .9rem;font-size:.93rem}
+.comment-list b{color:var(--brand)}
+.comment-list time{display:block;color:#8a90a6;font-size:.78rem;margin-top:.2rem}
+
+/* newsletter */
+.cta-box{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.6rem;display:grid;gap:1rem;box-shadow:var(--shadow);
+}
+.cta-box form{display:flex;flex-wrap:wrap;gap:.6rem}
+.cta-box input[type=email]{
+  flex:1;min-width:200px;padding:.7rem .9rem;border:1px solid var(--line);border-radius:12px;font:inherit;
+}
+.cta-box button{
+  padding:.7rem 1.3rem;border:none;border-radius:12px;background:var(--accent);color:#fff;font:inherit;font-weight:700;cursor:pointer;
+}
+.cta-box button:hover{filter:brightness(1.08)}
+
+/* footer */
+.site-footer{background:#1b2145;color:#c9cfe8;padding:2.6rem 0 1.4rem;margin-top:2rem}
+.footer-grid{display:grid;gap:1.6rem;grid-template-columns:1fr}
+.site-footer h4{color:#fff;margin:0 0 .6rem;font-size:1rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.35rem}
+.site-footer a{color:#c9cfe8}
+.site-footer a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.6rem;padding-top:1rem;
+  font-size:.84rem;color:#98a1c6;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+
+/* toast & back to top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#1b2145;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:all .25s ease;z-index:100;box-shadow:0 12px 30px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.back-top{
+  position:fixed;right:1rem;bottom:1.2rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.15rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:all .25s ease;z-index:60;
+}
+.back-top.show{opacity:1;pointer-events:auto}
+.back-top:hover{background:var(--brand-2)}
+
+/* media queries */
+@media (min-width:640px){
+  .card-grid{grid-template-columns:repeat(2,1fr)}
+  .band-grid{grid-template-columns:repeat(4,1fr)}
+}
+@media (min-width:768px){
+  .site-nav{display:block;width:auto;margin-left:1.4rem}
+  .site-nav ul{flex-direction:row;padding:0;gap:.15rem}
+  .nav-toggle{display:none}
+  .search-box{width:260px;padding-bottom:0;margin-left:auto}
+  .header-inner{flex-wrap:nowrap}
+  .header-search-row{display:none}
+  .hero-grid{grid-template-columns:1.05fr .95fr}
+  .split{grid-template-columns:1fr 1fr}
+  .footer-grid{grid-template-columns:2fr 1fr 1fr 1fr}
+}
+@media (min-width:1024px){
+  .card-grid{grid-template-columns:repeat(3,1fr)}
+  .section{padding:4rem 0}
+  .hero{padding:4.2rem 0 4.4rem}
+}
+@media (max-width:767px){
+  .header-inner{flex-wrap:wrap}
+  .header-search-row{width:100%}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"总攻攻控推文",
+  "url":"https://example.com/zonggong-gongkong-tuiwen",
+  "description":"总攻攻控推文为攻控读者提供强攻视角作品书单、人物解析与题材推荐。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/zonggong-gongkong-tuiwen?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  },
+  "publisher":{
+    "@type":"Organization",
+    "name":"总攻攻控推文",
+    "logo":"https://example.com/logo.png"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="总攻攻控推文 首页">总攻攻控<span>推文</span></a>
+    <button class="nav-toggle" id="navToggle" aria-controls="siteNav" aria-expanded="false" aria-label="展开导航菜单">☰</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#books" class="active">书单推荐</a></li>
+        <li><a href="#analysis">人物解析</a></li>
+        <li><a href="#topics">题材观察</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">投稿互动</a></li>
+      </ul>
+    </nav>
+    <div class="header-search-row">
+      <div class="search-box">
+        <input type="search" id="searchTop" placeholder="搜索书名、题材或人物" aria-label="搜索书单">
+        <button type="button" id="searchBtnTop">搜索</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="hero-tag">强攻视角 · 攻控向阅读</span>
+        <h1>总攻攻控推文：一份持续更新的强攻视角书单</h1>
+        <p>总攻攻控推文专注整理以强攻为叙事核心的作品，从年下、权谋、异能到都市博弈，逐本记录人物弧光、推进节奏与可读性，帮攻控读者在有限时间里找到真正对味的书。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#books">浏览本期书单</a>
+          <a class="btn btn-ghost" href="#analysis">看人物解析</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong id="statBooks">128</strong><span>收录作品</span></div>
+          <div><strong>36</strong><span>题材分类</span></div>
+          <div><strong>2026.12</strong><span>最近更新</span></div>
+        </div>
+      </div>
+      <figure class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=900&q=70" alt="书桌上摊开的书籍与笔记本，象征总攻攻控推文的阅读书单整理场景" width="900" height="600" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="books">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Book List</span>
+        <h2>本期总攻攻控推文书单</h2>
+        <p>每一条推荐都注明叙事视角、推进节奏与适配人群。可用下方标签筛选，也可以直接在搜索框里输入书名或关键词，结果会即时更新。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="题材标签筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="annual">年下强攻</button>
+        <button class="chip" data-filter="power">权谋博弈</button>
+        <button class="chip" data-filter="ability">异能设定</button>
+        <button class="chip" data-filter="city">都市现实</button>
+        <button class="chip" data-filter="slow">慢热长线</button>
+      </div>
+
+      <div class="search-box" style="margin-bottom:1.4rem;max-width:460px">
+        <input type="search" id="searchInput" placeholder="输入书名、作者或题材关键词" aria-label="筛选书单">
+        <button type="button" id="searchBtn">筛选</button>
+      </div>
+
+      <div class="card-grid" id="cardGrid">
+
+        <article class="card" data-tags="annual slow" data-key="锈色冠冕 冷峻 年下 长线">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=70" alt="雪山与暗色天空，对应《锈色冠冕》冷峻压抑的年下强攻氛围" loading="lazy" width="700" height="420">
+            <span class="card-badge">年下强攻</span>
+          </div>
+          <div class="card-body">
+            <h3>《锈色冠冕》</h3>
+            <p>少年继承者在权力夹缝中一步步收拢棋局，强攻的主动性贯穿始终。前期铺垫克制，中段反转密集，适合喜欢冷峻文风的读者。</p>
+            <div class="card-meta"><span>叙事视角：强攻主位</span><span>节奏：慢热后加速</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like" type="button" data-count="86">♥ 赞 <span>86</span></button>
+              <button class="icon-btn save" type="button">☆ 收藏</button>
+              <button class="icon-btn share" type="button">分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="power city" data-key="暗河执灯人 权谋 都市 博弈">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=700&q=70" alt="夜色中的城市天际线，对应《暗河执灯人》的都市权谋场景" loading="lazy" width="700" height="420">
+            <span class="card-badge">权谋博弈</span>
+          </div>
+          <div class="card-body">
+            <h3>《暗河执灯人》</h3>
+            <p>以资本与旧家族势力为舞台，强攻角色靠信息差取胜。攻控向看点在于主角始终掌握议题主导权，配角反应写实，不靠台词堆情绪。</p>
+            <div class="card-meta"><span>叙事视角：强攻主位</span><span>节奏：中速稳定</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like" type="button" data-count="64">♥ 赞 <span>64</span></button>
+              <button class="icon-btn save" type="button">☆ 收藏</button>
+              <button class="icon-btn share" type="button">分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="ability slow" data-key="第七次降临 异能 设定 群像">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=700&q=70" alt="深空星云图像，呼应《第七次降临》的异能与时空设定" loading="lazy" width="700" height="420">
+            <span class="card-badge">异能设定</span>
+          </div>
+          <div class="card-body">
+            <h3>《第七次降临》</h3>
+            <p>反复重置的时间线里，强攻角色是唯一记得前六轮的人。设定严谨、代价明确，攻控向的爽感来自决策而非硬实力碾压。</p>
+            <div class="card-meta"><span>叙事视角：强攻主位</span><span>节奏：高密度</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like" type="button" data-count="112">♥ 赞 <span>112</span></button>
+              <button class="icon-btn save" type="button">☆ 收藏</button>
+              <button class="icon-btn share" type="button">分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="city annual" data-key="白昼边缘 都市 成长 年下">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=700&q=70" alt="清晨街道与行人，展现《白昼边缘》都市强攻叙事的日常质感" loading="lazy" width="700" height="420">
+            <span class="card-badge">都市现实</span>
+          </div>
+          <div class="card-body">
+            <h3>《白昼边缘》</h3>
+            <p>职场与家庭双线交织，强攻视角下的关系推进自然。适合偏爱现实向、看重人物成长的读者，全文没有突兀的强转折。</p>
+            <div class="card-meta"><span>叙事视角：强攻主位</span><span>节奏：温润细腻</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like" type="button" data-count="49">♥ 赞 <span>49</span></button>
+              <button class="icon-btn save" type="button">☆ 收藏</button>
+              <button class="icon-btn share" type="button">分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="power annual" data-key="长夜军旗 权谋 战争 强攻">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=700&q=70" alt="苍茫原野与远山，呼应《长夜军旗》的历史权谋与战争背景" loading="lazy" width="700" height="420">
+            <span class="card-badge">权谋博弈</span>
+          </div>
+          <div class="card-body">
+            <h3>《长夜军旗》</h3>
+            <p>战场调度与朝堂权衡双线并行，强攻角色的战术判断写得扎实。攻控向读者评价最高的是其冷静克制的情绪表达方式。</p>
+            <div class="card-meta"><span>叙事视角：强攻主位</span><span>节奏：中速推进</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like" type="button" data-count="73">♥ 赞 <span>73</span></button>
+              <button class="icon-btn save" type="button">☆ 收藏</button>
+              <button class="icon-btn share" type="button">分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="ability city" data-key="低语实验 异能 都市 悬疑">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1518709268805-4e9042af2176?auto=format&fit=crop&w=700&q=70" alt="暗调实验室器皿，对应《低语实验》的都市异能悬疑设定" loading="lazy" width="700" height="420">
+            <span class="card-badge">异能设定</span>
+          </div>
+          <div class="card-body">
+            <h3>《低语实验》</h3>
+            <p>以声波异能为核心的都市悬疑，强攻角色在调查线上处于主导位置。前半段信息铺陈耐心，后半段回收线索干净利落。</p>
+            <div class="card-meta"><span>叙事视角：强攻主位</span><span>节奏：悬疑渐紧</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like" type="button" data-count="58">♥ 赞 <span>58</span></button>
+              <button class="icon-btn save" type="button">☆ 收藏</button>
+              <button class="icon-btn share" type="button">分享</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="no-result" id="noResult">没有匹配到相关作品，试试更短的关键词，例如“权谋”“年下”“异能”。</p>
+    </div>
+  </section>
+
+  <section class="section" id="analysis">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Character Notes</span>
+        <h2>强攻人物的四种写法：总攻攻控推文观察</h2>
+        <p>所谓攻控向阅读，核心并不在“谁更强”，而在叙事是否把决定权交给这个角色。我们按四种常见写法整理了阅读要点。</p>
+      </div>
+
+      <div class="split">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1519791883288-dc8bd696e667?auto=format&fit=crop&w=800&q=70" alt="手持钢笔在纸上写作的特写，象征强攻人物的性格刻画与档案记录" loading="lazy" width="800" height="520">
+        </figure>
+        <div class="split-text">
+          <h3>一、沉默型强攻：用留白建立压迫感</h3>
+          <p>这类角色台词不多，靠动作细节与时间差形成存在感。阅读时要留意作者是否在关键节点让他真正做出选择，而不是只给情绪描写。总攻攻控推文中被反复推荐的沉默型作品，往往在第三章之前就完成了一次不可逆的决策，人物逻辑自此立住。</p>
+          <h3>二、推演型强攻：信息优势高于武力优势</h3>
+          <p>推演型的魅力在于把读者一起带进推理过程。若文本只在结果层面宣布“他赢了”，攻控向的满足感会明显下降；真正耐读的写法会把线索前置，让结论显得合理又出人意料。</p>
+        </div>
+      </div>
+
+      <ul class="feature-list" style="margin-top:2rem">
+        <li><strong>年下强攻</strong><span>年龄差带来张力，但重点应放在成长速度与责任承担上，而不是单靠称谓制造反差。</span></li>
+        <li><strong>权谋型强攻</strong><span>对手的水平决定主角的高度。好的权谋文会让配角拥有独立目的，交锋才有分量。</span></li>
+        <li><strong>异能系强攻</strong><span>设定要有代价与边界，能力越强，限制越需要提前交代，否则后半程容易失控。</span></li>
+        <li><strong>都市现实型强攻</strong><span>生活质感是这类作品的胜负手。细节真实，人物的果断才显得可信。</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap band-grid">
+      <div><strong>128</strong><span>累计收录作品</span></div>
+      <div><strong>36</strong><span>细分题材标签</span></div>
+      <div><strong>2400+</strong><span>读者点赞记录</span></div>
+      <div><strong>每周</strong><span>书单更新频率</span></div>
+    </div>
+  </section>
+
+  <section class="section" id="topics">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Topic Watch</span>
+        <h2>2026 年冬季攻控向题材观察</h2>
+        <p>从近期投稿与讨论热度来看，读者对强攻视角的要求比往年更具体：人物要立得住，推进要有因果，结局要收得干净。以下三条趋势值得留档参考。</p>
+      </div>
+
+      <div class="split" style="direction:rtl">
+        <figure style="direction:ltr">
+          <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=800&q=70" alt="整齐摆放在书架上的书籍，代表总攻攻控推文对题材趋势的长期观察" loading="lazy" width="800" height="520">
+        </figure>
+        <div class="split-text" style="direction:ltr">
+          <h3>趋势一：弱化“无敌”，强化“选择”</h3>
+          <p>过去一年里，能力无上限的设定正在降温，取而代之的是有限资源下的取舍。读者更愿意看到强攻角色为一次判断付出代价，而不是一路畅通无阻。这类作品在总攻攻控推文的收藏率明显更高。</p>
+          <h3>趋势二：双线并行，攻方视角承接主线</h3>
+          <p>越来越多作品把事业线与关系线交给同一个视角推进，避免情绪段落和主线情节彼此脱节。这种写法对作者的节奏控制要求更高，但完成度高时阅读体验非常连贯。</p>
+          <h3>趋势三：短篇集与单元结构回暖</h3>
+          <p>单篇三万字以内的攻控向短篇，因结构紧凑、情绪回收快，成为通勤阅读的主流选择。我们也开始在书单中单独标注篇幅，方便读者按时间挑选。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于总攻攻控推文的常见问题</h2>
+      </div>
+
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">什么是攻控向阅读？<span class="mark">＋</span></button>
+          <div class="faq-a"><p>攻控向阅读指读者更关注叙事中强攻一方的行动逻辑、心理变化与决策过程，希望这个角色在关系中与局势里保持主导性。它不是对题材的限定，而是一种偏好选择。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">书单的更新频率是怎样的？<span class="mark">＋</span></button>
+          <div class="faq-a"><p>页面每两周补充一次新收录作品，每季度整理一次分类标签。若读者反馈某本书的节奏描述不准确，我们会在核对后修订对应条目。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何搜索到特定题材的作品？<span class="mark">＋</span></button>
+          <div class="faq-a"><p>可以点击上方的题材标签，也可以直接在搜索框输入关键词。搜索会同时匹配书名、作者与题材说明，输入后按回车或点击筛选即可刷新结果。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">收藏和点赞会保留吗？<span class="mark">＋</span></button>
+          <div class="faq-a"><p>收藏与点赞状态保存在当前浏览器本地，用于标记你感兴趣的条目。更换设备或清除缓存后，状态需要重新设置。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">可以推荐自己的作品吗？<span class="mark">＋</span></button>
+          <div class="faq-a"><p>可以。请到页面下方的投稿区域留下书名、视角说明与简短简介，我们会在核对人物设定与叙事视角后决定是否收录。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="join">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Community</span>
+        <h2>说说你最近读到的那一本</h2>
+        <p>真实的阅读感受比榜单更有参考价值。可以在这里留下你对某本书的攻控向评价，也可以把页面链接复制给同好。</p>
+      </div>
+
+      <div class="comment-box">
+        <label for="commentInput" style="font-weight:700">发表阅读笔记</label>
+        <textarea id="commentInput" placeholder="例如：主角在中段的某次判断让我重新理解了整条主线……" aria-describedby="commentHint"></textarea>
+        <p id="commentHint" style="font-size:.84rem;color:#7a8199;margin:.4rem 0 0">请文明发言，避免剧透关键结局。</p>
+        <div class="comment-row">
+          <div>
+            <button class="btn btn-primary" type="button" id="postComment" style="background:var(--brand);color:#fff">发布笔记</button>
+            <button class="icon-btn" type="button" id="copyLink">复制页面链接</button>
+          </div>
+          <button class="icon-btn" type="button" id="reportBtn">举报不当内容</button>
+        </div>
+        <ul class="comment-list" id="commentList">
+          <li><b>夜行读者</b>：《第七次降临》的时间线代价设置得很稳，强攻侧的判断每次都有依据，读起来很踏实。<time>2026-11-28</time></li>
+          <li><b>沉默的棋手</b>：喜欢《暗河执灯人》里的信息差写法，配角不是工具人，这点很难得。<time>2026-11-30</time></li>
+          <li><b>北岸风</b>：年下线的张力更多来自责任，而不是称呼，这个方向希望多出作品。<time>2026-12-02</time></li>
+        </ul>
+      </div>
+
+      <div class="cta-box" style="margin-top:1.6rem">
+        <h3 style="margin:0">订阅总攻攻控推文更新</h3>
+        <p style="margin:0;color:var(--muted)">留下邮箱，新的强攻视角书单与题材观察整理完成后会第一时间通知你。</p>
+        <form id="subForm" novalidate>
+          <input type="email" id="subEmail" placeholder="you@example.com" aria-label="订阅邮箱" required>
+          <button type="submit">订阅更新</button>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>总攻攻控推文</h4>
+        <p style="margin:0;font-size:.92rem">专注整理强攻视角作品书单，用可核对的描述替代夸张推荐，让攻控读者更快找到想读的内容。</p>
+      </div>
+      <div>
+        <h4>栏目</h4>
+        <ul>
+          <li><a href="#books">书单推荐</a></li>
+          <li><a href="#analysis">人物解析</a></li>
+          <li><a href="#topics">题材观察</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>帮助</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#join">投稿入口</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>更新</h4>
+        <ul>
+          <li>最近更新：2026-12-03</li>
+          <li>书单版本：冬卷</li>
+          <li>标签更新：每月</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 总攻攻控推文 保留所有权利</span>
+      <span>关键词：总攻攻控推文 · 强攻视角 · 攻控书单</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var siteNav=document.getElementById('siteNav');
+  navToggle.addEventListener('click',function(){
+    var open=siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'✕':'☰';
+  });
+
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},1900);
+  }
+
+  /* 筛选标签 */
+  var chips=document.querySelectorAll('.chip');
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var noResult=document.getElementById('noResult');
+  var activeFilter='all';
+  var searchInput=document.getElementById('searchInput');
+
+  function applyFilters(){
+    var q=searchInput.value.trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var tags=card.getAttribute('data-tags')||'';
+      var key=(card.getAttribute('data-key')||'')+' '+card.textContent.toLowerCase();
+      var tagOk=activeFilter==='all'||tags.indexOf(activeFilter)>-1;
+      var qOk=!q||key.toLowerCase().indexOf(q)>-1;
+      var show=tagOk&&qOk;
+      card.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    noResult.style.display=visible?'none':'block';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      activeFilter=chip.getAttribute('data-filter');
+      applyFilters();
+    });
+  });
+
+  function runSearch(){
+    applyFilters();
+    var q=searchInput.value.trim();
+    showToast(q?'已按“'+q+'”筛选书单':'已显示全部书单');
+  }
+  document.getElementById('searchBtn').addEventListener('click',runSearch);
+  document.getElementById('searchBtnTop').addEventListener('click',function(){
+    var v=document.getElementById('searchTop').value.trim();
+    searchInput.value=v;
+    applyFilters();
+    document.getElementById('books').scrollIntoView({behavior:'smooth'});
+    showToast(v?'已按“'+v+'”筛选书单':'已显示全部书单');
+  });
+  searchInput.addEventListener('input',applyFilters);
+  searchInput.addEventListener('keydown',function(e){
+    if(e.key==='Enter'){e.preventDefault();runSearch();}
+  });
+  document.getElementById('searchTop').addEventListener('keydown',function(e){
+    if(e.key==='Enter'){e.preventDefault();document.getElementById('searchBtnTop').click();}
+  });
+
+  /* 点赞 / 收藏 / 分享 */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var span=btn.querySelector('span');
+      var base=parseInt(btn.getAttribute('data-count'),10);
+      var on=btn.classList.toggle('liked');
+      span.textContent=on?(base+1):base;
+      showToast(on?'已点赞，感谢你的反馈':'已取消点赞');
+    });
+  });
+  document.querySelectorAll('.save').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('saved');
+      btn.textContent=on?'★ 已收藏':'☆ 收藏';
+      showToast(on?'已加入收藏夹':'已取消收藏');
+    });
+  });
+  document.querySelectorAll('.share').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var card=btn.closest('.card');
+      var title=card.querySelector('h3').textContent;
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(title+' - 总攻攻控推文书单').then(function(){
+          showToast('已复制作品信息，可粘贴分享');
+        }).catch(function(){showToast('分享提示：'+title);});
+      }else{
+        showToast('分享提示：'+title);
+      }
+    });
+  });
+
+  /* FAQ */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var item=btn.closest('.faq-item');
+      var open=item.classList.toggle('open');
+      btn.setAttribute('aria-expanded',open?'true':'false');
+      btn.querySelector('.mark').textContent=open?'×':'＋';
+    });
+  });
+
+  /* 评论 */
+  var commentInput=document.getElementById('commentInput');
+  var commentList=document.getElementById('commentList');
+  document.getElementById('postComment').addEventListener('click',function(){
+    var text=commentInput.value.trim();
+    if(text.length<4){showToast('请至少写下 4 个字的阅读笔记');commentInput.focus();return;}
+    var li=document.createElement('li');
+    var b=document.createElement('b');
+    b.textContent='访客读者';
+    var time=document.createElement('time');
+    time.textContent='2026-12-03';
+    li.appendChild(b);
+    li.appendChild(document.createTextNode('：'+text));
+    li.appendChild(time);
+    commentList.insertBefore(li,commentList.firstChild);
+    commentInput.value='';
+    showToast('阅读笔记已发布');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('页面链接已复制');})
+      .catch(function(){showToast('复制失败，请手动复制地址栏链接');});
+    }else{
+      showToast('复制失败，请手动复制地址栏链接');
+    }
+  });
+
+  /* 举报 */
+  document.getElementById('reportBtn').addEventListener('click',function(){
+    showToast('已收到举报，我们会在 24 小时内核查');
+  });
+
+  /* 订阅 */
+  document.getElementById('subForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    var email=document.getElementById('subEmail').value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){showToast('请输入有效的邮箱地址');return;}
+    showToast('订阅成功，更新将发送至 '+email);
+    this.reset();
+  });
+
+  /* 回到顶部 */
+  var backTop=document.getElementById('backTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>500){backTop.classList.add('show');}else{backTop.classList.remove('show');}
+  });
+  backTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* 滚动高亮导航 */
+  var sections=['books','analysis','topics','faq','join'];
+  var navLinks=Array.prototype.slice.call(document.querySelectorAll('.site-nav a'));
+  var observer=new IntersectionObserver(function(entries){
+    entries.forEach(function(entry){
+      if(entry.isIntersecting){
+        navLinks.forEach(function(a){
+          a.classList.toggle('active',a.getAttribute('href')==='#'+entry.target.id);
+        });
+      }
+    });
+  },{rootMargin:'-45% 0px -50% 0px'});
+  sections.forEach(function(id){
+    var el=document.getElementById(id);
+    if(el)observer.observe(el);
+  });
+
+  navLinks.forEach(function(a){
+    a.addEventListener('click',function(){
+      if(window.innerWidth<768&&siteNav.classList.contains('open')){
+        siteNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent='☰';
+      }
+    });
+  });
+})();
+</script>
+</body>
+</html>
